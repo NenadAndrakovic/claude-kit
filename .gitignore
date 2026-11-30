@@ -1,0 +1,9 @@
+# Only the kit is versioned in this repo.
+/*
+!/.gitignore
+!/README.md
+!/.claude/
+
+# Never version these inside the kit
+.DS_Store
+.idea/

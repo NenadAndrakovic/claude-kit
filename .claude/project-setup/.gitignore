@@ -1,0 +1,8 @@
+# Project setup files contain secrets, credentials and customer data.
+# Never commit them. Only the folder structure and docs are tracked.
+*
+!.gitignore
+!README.md
+!setup-notes.md
+!*/
+!*/.gitkeep
