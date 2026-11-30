@@ -1,4 +1,4 @@
-# Favicode Claude Kit (master)
+# Dev Claude Kit (master)
 
 Master copy of the reusable `.claude` agent kit for Claude Code.
 
