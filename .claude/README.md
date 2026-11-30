@@ -1,4 +1,4 @@
-# .claude — Favicode agent kit
+# .claude — Dev agent kit
 
 A reusable configuration for **Claude Code**. Copy this `.claude` folder into the root of any project and the agent will:
 
